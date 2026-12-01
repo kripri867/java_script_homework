@@ -1,0 +1,24 @@
+{
+  "name": "lesson-18",
+  "version": "1.0.0",
+  "description": "",
+  "main": "functions.js",
+  "scripts": {
+  "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kripri867/java_script_homework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kripri867/java_script_homework/issues"
+  },
+  "homepage": "https://github.com/kripri867/java_script_homework#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
