@@ -1,0 +1,26 @@
+$primary-color: #2563eb;
+$bg-color: #f8fafc;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: $bg-color;
+  color: #0f172a;
+}
+
+.container {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 16px;
+
+  h1 {
+    color: $primary-color;
+  }
+}
