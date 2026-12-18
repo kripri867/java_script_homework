@@ -1,0 +1,10 @@
+$font-stack: 'MyFont', sans-serif;
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('./font.woff2') format('woff2');
+}
+
+body {
+  font-family: $font-stack;
+}
