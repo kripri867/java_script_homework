@@ -1,0 +1,1 @@
+{"version":3,"file":"main.85e65446bdfb0988aeff.css","mappings":"AAEA,WACE,qBACA,4DAGF,KACE,+BARW,K","sources":["webpack://lesson-18/./src/style.scss"],"sourcesContent":["$font-stack: 'MyFont', sans-serif;\n\n@font-face {\n  font-family: 'MyFont';\n  src: url('./font.woff2') format('woff2');\n}\n\nbody {\n  font-family: $font-stack;\n}"],"names":[],"sourceRoot":""}
